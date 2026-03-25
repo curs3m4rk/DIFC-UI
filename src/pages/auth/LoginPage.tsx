@@ -125,7 +125,7 @@ export default function LoginPage() {
             </Button>
 
             <Stack direction="row" justifyContent="space-between" flexWrap="wrap" spacing={1}>
-              <Link href="#" variant="body2" onClick={(e) => e.preventDefault()}>
+              <Link href="/forgot-password" variant="body2">
                 Forgot password?
               </Link>
               <Link href="/signup" variant="body2">
